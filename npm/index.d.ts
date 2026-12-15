@@ -30,13 +30,21 @@ declare module '@apiverve/nameservers' {
       hasMultipleProviders: boolean | null;
       nameservers:          Nameserver[];
       uniqueOwners:         (null | string)[];
+      uniqueProviders:      (null | string)[];
+      uniqueProviderNames:  (null | string)[];
+      uniqueNetworks:       (null | string)[];
+      zone:                 null | string;
   }
   
   interface Nameserver {
-      nameserver:  null | string;
-      ipAddresses: (null | string)[];
-      reverseDNS:  null | string;
-      owner:       null | string;
+      nameserver:   null | string;
+      provider:     null | string;
+      providerName: null | string;
+      ipAddresses:  (null | string)[];
+      asn:          null | string;
+      network:      null | string;
+      reverseDNS:   null | string;
+      owner:        null | string;
   }
 
   export default class nameserversWrapper {
