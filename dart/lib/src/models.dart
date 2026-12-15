@@ -61,6 +61,10 @@ class NameserversData {
   bool? hasMultipleProviders;
   List<NameserversDataNameserversItem>? nameservers;
   List<String>? uniqueOwners;
+  List<String>? uniqueProviders;
+  List<String>? uniqueProviderNames;
+  List<String>? uniqueNetworks;
+  String? zone;
 
   NameserversData({
     this.domain,
@@ -68,6 +72,10 @@ class NameserversData {
     this.hasMultipleProviders,
     this.nameservers,
     this.uniqueOwners,
+    this.uniqueProviders,
+    this.uniqueProviderNames,
+    this.uniqueNetworks,
+    this.zone,
   });
 
   factory NameserversData.fromJson(Map<String, dynamic> json) => NameserversData(
@@ -76,25 +84,41 @@ class NameserversData {
       hasMultipleProviders: json['hasMultipleProviders'],
       nameservers: (json['nameservers'] as List?)?.map((e) => NameserversDataNameserversItem.fromJson(e)).toList(),
       uniqueOwners: (json['uniqueOwners'] as List?)?.cast<String>(),
+      uniqueProviders: (json['uniqueProviders'] as List?)?.cast<String>(),
+      uniqueProviderNames: (json['uniqueProviderNames'] as List?)?.cast<String>(),
+      uniqueNetworks: (json['uniqueNetworks'] as List?)?.cast<String>(),
+      zone: json['zone'],
     );
 }
 
 class NameserversDataNameserversItem {
   String? nameserver;
+  String? provider;
+  String? providerName;
   List<String>? ipAddresses;
+  String? asn;
+  String? network;
   String? reverseDns;
   String? owner;
 
   NameserversDataNameserversItem({
     this.nameserver,
+    this.provider,
+    this.providerName,
     this.ipAddresses,
+    this.asn,
+    this.network,
     this.reverseDns,
     this.owner,
   });
 
   factory NameserversDataNameserversItem.fromJson(Map<String, dynamic> json) => NameserversDataNameserversItem(
       nameserver: json['nameserver'],
+      provider: json['provider'],
+      providerName: json['providerName'],
       ipAddresses: (json['ipAddresses'] as List?)?.cast<String>(),
+      asn: json['asn'],
+      network: json['network'],
       reverseDns: json['reverseDns'],
       owner: json['owner'],
     );
