@@ -371,25 +371,67 @@ using (var apiClient = new NameserversAPIClient("[YOUR_API_KEY]"))
     "hasMultipleProviders": false,
     "nameservers": [
       {
-        "nameserver": "ns1.google.com",
+        "nameserver": "ns3.google.com",
+        "provider": "google",
+        "providerName": "Google",
         "ipAddresses": [
-          "216.239.32.10"
+          "216.239.36.10"
         ],
-        "reverseDns": "ns1.google.com",
+        "asn": "AS15169",
+        "network": "GOOGLE - Google LLC",
+        "reverseDns": "ns3.google.com",
         "owner": "google.com"
       },
       {
         "nameserver": "ns2.google.com",
+        "provider": "google",
+        "providerName": "Google",
         "ipAddresses": [
           "216.239.34.10"
         ],
+        "asn": "AS15169",
+        "network": "GOOGLE - Google LLC",
         "reverseDns": "ns2.google.com",
+        "owner": "google.com"
+      },
+      {
+        "nameserver": "ns4.google.com",
+        "provider": "google",
+        "providerName": "Google",
+        "ipAddresses": [
+          "216.239.38.10"
+        ],
+        "asn": "AS15169",
+        "network": "GOOGLE - Google LLC",
+        "reverseDns": "ns4.google.com",
+        "owner": "google.com"
+      },
+      {
+        "nameserver": "ns1.google.com",
+        "provider": "google",
+        "providerName": "Google",
+        "ipAddresses": [
+          "216.239.32.10"
+        ],
+        "asn": "AS15169",
+        "network": "GOOGLE - Google LLC",
+        "reverseDns": "ns1.google.com",
         "owner": "google.com"
       }
     ],
     "uniqueOwners": [
       "google.com"
-    ]
+    ],
+    "uniqueProviders": [
+      "google"
+    ],
+    "uniqueProviderNames": [
+      "Google"
+    ],
+    "uniqueNetworks": [
+      "GOOGLE - Google LLC"
+    ],
+    "zone": "google.com"
   }
 }
 ```

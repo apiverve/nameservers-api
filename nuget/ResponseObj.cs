@@ -46,6 +46,18 @@ namespace APIVerve.API.Nameservers
 
         [JsonProperty("uniqueOwners")]
         public string[] UniqueOwners { get; set; }
+
+        [JsonProperty("uniqueProviders")]
+        public string[] UniqueProviders { get; set; }
+
+        [JsonProperty("uniqueProviderNames")]
+        public string[] UniqueProviderNames { get; set; }
+
+        [JsonProperty("uniqueNetworks")]
+        public string[] UniqueNetworks { get; set; }
+
+        [JsonProperty("zone")]
+        public string Zone { get; set; }
     }
 
     public partial class Nameserver
@@ -53,8 +65,20 @@ namespace APIVerve.API.Nameservers
         [JsonProperty("nameserver")]
         public string NameserverNameserver { get; set; }
 
+        [JsonProperty("provider")]
+        public string Provider { get; set; }
+
+        [JsonProperty("providerName")]
+        public string ProviderName { get; set; }
+
         [JsonProperty("ipAddresses")]
         public string[] IpAddresses { get; set; }
+
+        [JsonProperty("asn")]
+        public string Asn { get; set; }
+
+        [JsonProperty("network")]
+        public string Network { get; set; }
 
         [JsonProperty("reverseDns")]
         public string ReverseDns { get; set; }
